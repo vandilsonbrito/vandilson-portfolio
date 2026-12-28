@@ -1,7 +1,7 @@
 {
   "Metadata": {
     "title": "Vandilson Brito · Desenvolvedor Full Stack",
-    "description": "Desenvolvedor Full Stack com 2 anos de experiência em TypeScript, React, Next.js e Node.js. Veja minha experiência, projetos e stack."
+    "description": "Desenvolvedor Full Stack com experiência em TypeScript, React, Next.js e Node.js. Veja minha experiência, projetos e stack."
   },
   "Nav": {
     "label": "Navegação principal",
@@ -46,7 +46,7 @@
     "title": "Experiência",
     "techLabel": "Tecnologias",
     "grm": {
-      "period": "fev 2025 → atual · remoto",
+      "period": "jan 2025 → dez 2026 · remoto",
       "role": "Desenvolvedor Full Stack",
       "company": "GRM – Gestão Documental",
       "bullets": {
@@ -56,7 +56,7 @@
       }
     },
     "freelance": {
-      "period": "out 2024 → atual · remoto",
+      "period": "out 2023 → atual · remoto",
       "role": "Desenvolvedor Full Stack",
       "company": "Freelancer",
       "bullets": {
@@ -113,7 +113,7 @@
     "photoAlt": "Foto de Vandilson Brito",
     "p1": "Graduado em Ciência e Tecnologia pela UFBA, onde dei meus primeiros passos na programação. Hoje, construo aplicações com foco em qualidade de software, aplicando Clean Code, princípios SOLID e testes automatizados.",
     "p2": "Em 2021, um intercâmbio voluntário pela Europa me trouxe mais do que inglês avançado: desenvolvi uma comunicação adaptável e empatia para lidar com diferentes perfis. Hoje, aplico essa vivência diretamente na engenharia de requisitos e no alinhamento estratégico com clientes.",
-    "languages": "Português — nativo · Inglês — avançado (C1) · Espanhol — básico"
+    "languages": "Português — nativo · Inglês — avançado (C1) · Espanhol — intermediário"
   },
   "Contact": {
     "title": "Bora construir algo?",

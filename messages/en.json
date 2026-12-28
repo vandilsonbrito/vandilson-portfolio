@@ -1,7 +1,7 @@
 {
   "Metadata": {
     "title": "Vandilson Brito · Full Stack Developer",
-    "description": "Full Stack Developer with 2 years of experience in TypeScript, React, Next.js and Node.js. See my experience, projects and stack."
+    "description": "Full Stack Developer with experience in TypeScript, React, Next.js and Node.js. See my experience, projects and stack."
   },
   "Nav": {
     "label": "Main navigation",
@@ -46,7 +46,7 @@
     "title": "Experience",
     "techLabel": "Technologies",
     "grm": {
-      "period": "Feb 2025 → present · remote",
+      "period": "Jan 2025 → Dec 2026 · remote",
       "role": "Full Stack Developer",
       "company": "GRM – Gestão Documental",
       "bullets": {
@@ -56,7 +56,7 @@
       }
     },
     "freelance": {
-      "period": "Oct 2024 → present · remote",
+      "period": "Oct 2023 → present · remote",
       "role": "Full Stack Developer",
       "company": "Freelance",
       "bullets": {
@@ -113,7 +113,7 @@
     "photoAlt": "Photo of Vandilson Brito",
     "p1": "Graduated in Science and Technology from the Federal University of Bahia (UFBA), where I took my first steps in programming. Today I build applications focused on software quality, applying Clean Code, SOLID principles and automated tests.",
     "p2": "In 2021, a volunteer exchange across Europe gave me more than advanced English: I developed adaptable communication and empathy for working with different profiles. Today I apply that experience directly to requirements engineering and strategic alignment with clients.",
-    "languages": "Portuguese — native · English — advanced (C1) · Spanish — basic"
+    "languages": "Portuguese — native · English — advanced (C1) · Spanish — intermediate"
   },
   "Contact": {
     "title": "Let's build something?",

@@ -56,10 +56,11 @@ export const featuredProjects: FeaturedProject[] = [
   },
 ];
 
-export type OtherProjectId = 'healthClinic' | 'bestTravel' | 'covid';
+export type OtherProjectId = 'healthClinic' | 'skillProof' | 'bestTravel' | 'covid';
 
 export const otherProjects: { id: OtherProjectId; url: string; stack: string }[] = [
   { id: 'healthClinic', url: 'https://health-clinic-by-vandilson.vercel.app/', stack: 'next.js · typescript · firebase' },
+  { id: 'skillProof', url: 'https://github.com/vandilsonbrito/SkillProof', stack: 'next.js · nestjs · postgresql' },
   { id: 'bestTravel', url: 'https://best-travel-omega.vercel.app/', stack: 'next.js · typescript · zustand' },
   { id: 'covid', url: 'https://dasboard-covid-19.vercel.app/', stack: 'next.js · typescript · leaflet' },
 ];

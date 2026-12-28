@@ -99,7 +99,8 @@
     "otherItems": {
       "bestTravel": "Best Travel",
       "covid": "Dashboard COVID-19",
-      "healthClinic": "Health Clinic"
+      "healthClinic": "Health Clinic",
+      "skillProof": "SkillProof"
     }
   },
   "Stack": {
